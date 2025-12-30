@@ -378,7 +378,7 @@ PublicDependencyModuleNames.AddRange(new string[]
 
 Mass AI의 기본 개념을 이해했다면, 다음 문서에서 코어 아키텍처를 상세히 살펴보겠습니다:
 
-- **다음**: [02_CoreArchitecture.md](02_CoreArchitecture.md) - Entity, Fragment, Processor, Archetype 시스템 상세 분석
+- **다음**: [02_CoreArchitecture.md](02_CoreArchitecture) - Entity, Fragment, Processor, Archetype 시스템 상세 분석
 
 ### 추천 학습 순서
 

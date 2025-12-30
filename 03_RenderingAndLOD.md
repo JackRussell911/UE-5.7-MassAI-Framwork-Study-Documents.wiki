@@ -538,7 +538,7 @@ NotVisibleUpdateRate = 4;  // 4프레임마다 (15fps 정도)
 
 렌더링과 LOD 시스템을 이해했다면, 다음 문서에서 애니메이션 통합을 살펴보겠습니다:
 
-- **다음**: [04_AnimationIntegration.md](04_AnimationIntegration.md) - 스켈레탈 애니메이션 통합 및 거리별 애니메이션 전략
+- **다음**: [04_AnimationIntegration.md](04_AnimationIntegration) - 스켈레탈 애니메이션 통합 및 거리별 애니메이션 전략
 
 ### 이 문서에서 배운 것
 

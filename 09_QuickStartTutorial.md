@@ -574,7 +574,7 @@ Content/
 
 ## 참고 문서
 
-- [01_SystemOverview.md](01_SystemOverview.md) - Mass AI 개요
-- [02_CoreArchitecture.md](02_CoreArchitecture.md) - 아키텍처 상세
-- [03_RenderingAndLOD.md](03_RenderingAndLOD.md) - LOD 시스템
-- [07_OptimizationGuide.md](07_OptimizationGuide.md) - 성능 최적화
+- [01_SystemOverview.md](01_SystemOverview) - Mass AI 개요
+- [02_CoreArchitecture.md](02_CoreArchitecture) - 아키텍처 상세
+- [03_RenderingAndLOD.md](03_RenderingAndLOD) - LOD 시스템
+- [07_OptimizationGuide.md](07_OptimizationGuide) - 성능 최적화

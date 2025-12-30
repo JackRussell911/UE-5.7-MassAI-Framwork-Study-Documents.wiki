@@ -788,7 +788,7 @@ Defer.PushCommand<FMassCommandChangeFragment>(
 
 코어 아키텍처를 이해했다면, 다음 문서에서 렌더링과 LOD 시스템을 살펴보겠습니다:
 
-- **다음**: [03_RenderingAndLOD.md](03_RenderingAndLOD.md) - ISM 렌더링, LOD 전환, 시각적 표현 시스템
+- **다음**: [03_RenderingAndLOD.md](03_RenderingAndLOD) - ISM 렌더링, LOD 전환, 시각적 표현 시스템
 
 ### 이 문서에서 배운 것
 

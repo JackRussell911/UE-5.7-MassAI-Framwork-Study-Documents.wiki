@@ -649,7 +649,7 @@ NewMesh->SetComponentTickEnabled(false);
 
 애니메이션 통합을 이해했다면, 다음 문서에서 행동 로직 시스템을 살펴보겠습니다:
 
-- **다음**: [05_BehaviorLogic.md](05_BehaviorLogic.md) - StateTree, Signal, Smart Objects를 활용한 몬스터 행동 구현
+- **다음**: [05_BehaviorLogic.md](05_BehaviorLogic) - StateTree, Signal, Smart Objects를 활용한 몬스터 행동 구현
 
 ### 이 문서에서 배운 것
 

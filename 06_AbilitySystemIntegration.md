@@ -1157,8 +1157,8 @@ class ULightweightAbilityProcessor : public UMassProcessor
 
 Ability System 통합 전략을 이해했다면, 이제 전체 시스템을 최적화할 차례예요:
 
-- **다음**: [07_OptimizationGuide.md](07_OptimizationGuide.md) - 1000-5000 마리 규모 최적화 전략 및 프로파일링 가이드
+- **다음**: [07_OptimizationGuide.md](07_OptimizationGuide) - 1000-5000 마리 규모 최적화 전략 및 프로파일링 가이드
 
 - **추가 참고**:
-  - [05_BehaviorLogic.md](05_BehaviorLogic.md) - StateTree와 Signal 시스템
-  - [03_RenderingAndLOD.md](03_RenderingAndLOD.md) - LOD 거리 설정
+  - [05_BehaviorLogic.md](05_BehaviorLogic) - StateTree와 Signal 시스템
+  - [03_RenderingAndLOD.md](03_RenderingAndLOD) - LOD 거리 설정

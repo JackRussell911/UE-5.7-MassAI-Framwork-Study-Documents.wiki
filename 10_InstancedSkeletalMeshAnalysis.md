@@ -573,9 +573,9 @@ UE 5.8+ 릴리스 노트에서 확인할 것:
 
 ## 참고 문서
 
-- [03_RenderingAndLOD.md](03_RenderingAndLOD.md) - LOD 시스템 상세
-- [04_AnimationIntegration.md](04_AnimationIntegration.md) - 애니메이션 통합
-- [07_OptimizationGuide.md](07_OptimizationGuide.md) - 최적화 전략
+- [03_RenderingAndLOD.md](03_RenderingAndLOD) - LOD 시스템 상세
+- [04_AnimationIntegration.md](04_AnimationIntegration) - 애니메이션 통합
+- [07_OptimizationGuide.md](07_OptimizationGuide) - 최적화 전략
 
 ---
 

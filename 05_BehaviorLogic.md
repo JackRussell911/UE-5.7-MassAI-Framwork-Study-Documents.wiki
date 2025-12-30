@@ -869,7 +869,7 @@ FVector GetPlayerLocation()
 
 행동 로직 시스템을 이해했다면, 다음 문서에서 Ability System 통합을 살펴보겠습니다:
 
-- **다음**: [06_AbilitySystemIntegration.md](06_AbilitySystemIntegration.md) - GAS와 Mass AI 병행 사용 전략
+- **다음**: [06_AbilitySystemIntegration.md](06_AbilitySystemIntegration) - GAS와 Mass AI 병행 사용 전략
 
 ### 이 문서에서 배운 것
 

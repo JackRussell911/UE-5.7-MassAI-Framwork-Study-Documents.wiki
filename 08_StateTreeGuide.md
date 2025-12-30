@@ -942,5 +942,5 @@ Schema: 사용 맥락 정의 (Mass용은 MassStateTreeSchema)
 
 ### 다음 단계
 
-- [05_BehaviorLogic.md](05_BehaviorLogic.md) - Signal 시스템과 Processor 기반 행동
-- [09_QuickStartTutorial.md](09_QuickStartTutorial.md) - 처음부터 따라하기
+- [05_BehaviorLogic.md](05_BehaviorLogic) - Signal 시스템과 Processor 기반 행동
+- [09_QuickStartTutorial.md](09_QuickStartTutorial) - 처음부터 따라하기
